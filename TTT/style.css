@@ -1,0 +1,70 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #9a8ea8, #7e7c91);
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 20px;
+  color: #333;
+  text-shadow: 1px 1px 2px #aaa;
+}
+
+#game {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin: 30px auto;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 2px solid #a8b64b;
+  font-size: 2em;
+  font-weight: bold;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cell:hover {
+  background: #b2dfdb;
+  transform: scale(1.05);
+}
+
+.cell.taken {
+  cursor: not-allowed;
+  background: #eeeeee;
+  color: #888;
+}
+
+#status {
+  margin: 15px;
+  font-size: 1.2em;
+  color: #00695c;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background: #88a848;
+  color: white;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #516f2d;
+}
